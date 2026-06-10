@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diana Sofia Abad Fernandez | Contacto</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f1f5f9;
+      color: #333333;
+      line-height: 1.6;
+    }
+
+    /* Menú de navegación */
+    header {
+      background-color: #ffffff;
+      border-bottom: 2px solid #e2e8f0;
+    }
+
+    .nav-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 18px;
+      font-weight: bold;
+      color: #1e3a8a;
+      text-decoration: none;
+    }
+
+    .nav-menu {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+      padding: 0;
+      margin: 0;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      font-size: 14px;
+      color: #64748b;
+    }
+
+    .nav-link:hover {
+      color: #1e3a8a;
+    }
+
+    .nav-link.active {
+      color: #1e3a8a;
+      font-weight: bold;
+      border-bottom: 2px solid #1e3a8a;
+    }
+
+    /* Área de contenido central */
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    /* Diseño de página de inicio (Flexbox simple) */
+    .home-layout {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .intro-container {
+      flex: 1.3;
+    }
+
+    .photo-container {
+      flex: 0.7;
+      text-align: center;
+    }
+
+    .profile-photo {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 4px solid #ffffff;
+    }
+
+    /* Títulos y textos */
+    .subtitle-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: bold;
+      color: #1e3a8a;
+      background-color: #dbeafe;
+      padding: 4px 10px;
+      border-radius: 15px;
+      margin-bottom: 10px;
+    }
+
+    .hero-title {
+      font-size: 28px;
+      color: #1e3a8a;
+      margin-top: 5px;
+      margin-bottom: 15px;
+    }
+
+    .bio-paragraph {
+      color: #475569;
+      margin-bottom: 12px;
+    }
+
+    .section-divider {
+      margin: 20px 0;
+      border: 0;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .section-title {
+      font-size: 18px;
+      color: #1e3a8a;
+      margin-bottom: 15px;
+    }
+
+    /* Tarjetas de enfoques académicos */
+    .focus-grid {
+      display: flex;
+      gap: 15px;
+    }
+
+    .focus-card {
+      flex: 1;
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-left: 4px solid #3b82f6;
+      padding: 15px;
+      border-radius: 5px;
+    }
+
+    .focus-card h3 {
+      font-size: 14px;
+      color: #1e3a8a;
+      margin: 0 0 5px 0;
+    }
+
+    .focus-card p {
+      font-size: 13px;
+      color: #64748b;
+      margin: 0;
+    }
+
+    /* Sección de experiencia laboral */
+    .simple-list {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .exp-item {
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 20px;
+    }
+
+    .exp-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 10px;
+    }
+
+    .exp-role {
+      font-size: 15px;
+      color: #1e3a8a;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    .exp-company {
+      font-size: 14px;
+      color: #3b82f6;
+      font-weight: bold;
+      margin-top: 2px;
+    }
+
+    .exp-date {
+      font-size: 12px;
+      font-weight: bold;
+      background-color: #f1f5f9;
+      color: #1e3a8a;
+      padding: 3px 8px;
+      border-radius: 5px;
+    }
+
+    .exp-details {
+      font-size: 14px;
+      color: #475569;
+      margin: 0;
+    }
+
+    /* Formulario de contacto */
+    .form-card {
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 25px;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 13px;
+      font-weight: bold;
+      margin-bottom: 5px;
+      color: #1e3a8a;
+    }
+
+    .form-input, .form-textarea {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #e2e8f0;
+      border-radius: 4px;
+      font-size: 14px;
+      background-color: #f1f5f9;
+      box-sizing: border-box;
+    }
+
+    .form-input:focus, .form-textarea:focus {
+      outline: none;
+      border-color: #1e3a8a;
+      background-color: #ffffff;
+    }
+
+    .form-textarea {
+      resize: vertical;
+      height: 100px;
+    }
+
+    .btn-submit {
+      width: 100%;
+      padding: 10px;
+      background-color: #1e3a8a;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .btn-submit:hover {
+      background-color: #3b82f6;
+    }
+
+    /* Botón de LinkedIn */
+    .simple-link-container {
+      display: flex;
+      justify-content: center;
+    }
+
+    .linkedin-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: #0077b5;
+      color: white;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: bold;
+      padding: 8px 16px;
+      border-radius: 20px;
+    }
+
+    .linkedin-btn:hover {
+      background-color: #005987;
+    }
+
+    .linkedin-btn svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+
+    /* Cajas de alerta */
+    .alert-box {
+      padding: 10px;
+      font-size: 13px;
+      font-weight: bold;
+      border-radius: 4px;
+      margin-bottom: 15px;
+      display: none;
+    }
+
+    .box-success {
+      background-color: #d1fae5;
+      color: #065f46;
+      border: 1px solid #10b981;
+    }
+
+    .box-error {
+      background-color: #fee2e2;
+      color: #991b1b;
+      border: 1px solid #ef4444;
+    }
+
+    /* Pie de página */
+    footer {
+      background-color: #ffffff;
+      border-top: 1px solid #e2e8f0;
+      padding: 15px 20px;
+    }
+
+    .footer-content {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: #64748b;
+    }
+
+    .footer-links a {
+      color: #64748b;
+      text-decoration: none;
+      margin-left: 15px;
+    }
+
+    .footer-links a:hover {
+      color: #1e3a8a;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Menú arriba -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Diana Sofia Abad Fernandez</a>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="experiencia.html" class="nav-link">Experiencia</a></li>
+          <li><a href="contacto.html" class="nav-link active">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Formulario Contacto -->
+  <main>
+    <div class="page-intro" style="margin-bottom: 30px; text-align: center;">
+      <span class="subtitle-badge">Contacto</span>
+      <h1 class="page-title" style="font-size: 28px; color: #1e3a8a; margin: 5px 0 10px 0;">Estemos en Contacto</h1>
+      <p class="page-subtitle" style="color: #64748b; margin: 0;">Envíame un mensaje o ingresa a mi perfil de LinkedIn.</p>
+    </div>
+
+    <div class="form-card">
+      
+      <!-- botón de linkedin -->
+      <div class="simple-link-container" style="margin-bottom: 25px;">
+        <a href="https://www.linkedin.com/in/diana-abad-761bbb238/" target="_blank" rel="noopener noreferrer" class="linkedin-btn" id="btn-linkedin">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          Ver Perfil
+        </a>
+      </div>
+
+      <!-- form de contacto -->
+      <section>
+        <div id="alert-success" class="alert-box box-success">
+          ¡Mensaje enviado con éxito! Te responderé lo antes posible.
+        </div>
+        <div id="alert-error" class="alert-box box-error">
+          Por favor, completa todos los campos del formulario.
+        </div>
+
+        <form id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="form-name" class="form-label">Nombre Completo *</label>
+            <input type="text" id="form-name" class="form-input" placeholder="Ingresa tu nombre" required>
+          </div>
+
+          <div class="form-group">
+            <label for="form-email" class="form-label">Correo Electrónico *</label>
+            <input type="email" id="form-email" class="form-input" placeholder="correo@ejemplo.com" required>
+            <span id="email-error-text" style="color: #ef4444; font-size: 12px; font-weight: bold; display: none; margin-top: 5px; display: none;">Ingresa una dirección de correo válida.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="form-message" class="form-label">Mensaje *</label>
+            <textarea id="form-message" class="form-textarea" placeholder="Escribe tu consulta aquí..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit" id="form-submit-btn">Enviar Mensaje</button>
+        </form>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- validación de errores -->
+  <script>
+    const boton = document.getElementById("form-submit-btn");
+    const alertaExito = document.getElementById("alert-success");
+    const alertaError = document.getElementById("alert-error");
+    const correoInput = document.getElementById("form-email");
+    const emailErrorText = document.getElementById("email-error-text");
+
+    boton.addEventListener("click", function(evento) {
+      // Detiene la recarga por defecto
+      evento.preventDefault();
+
+      // Lee los valores
+      const nombre = document.getElementById("form-name").value;
+      const correo = correoInput.value.trim();
+      const mensaje = document.getElementById("form-message").value;
+
+      alertaExito.style.display = "none";
+      alertaError.style.display = "none";
+      emailErrorText.style.display = "none";
+      correoInput.style.borderColor = "";
+
+      // Valida si falta algún dato
+      if (nombre === "" || correo === "" || mensaje === "") {
+        alertaError.textContent = "Por favor, completa todos los campos del formulario.";
+        alertaError.style.display = "block";
+      } else if (!correo.includes("@") || !correo.toLowerCase().endsWith(".com")) {
+        // Validación personalizada del correo
+        alertaError.textContent = "Por favor, verifica los datos colocados";
+        alertaError.style.display = "block";
+        emailErrorText.style.display = "block";
+        correoInput.style.borderColor = "#ef4444";
+      } else {
+        alertaExito.style.display = "block";
+        
+        // Limpia el formulario
+        document.getElementById("form-name").value = "";
+        correoInput.value = "";
+        document.getElementById("form-message").value = "";
+      }
+    });
+  </script>
+
+</body>
+</html>
